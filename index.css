@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.toggle img {
+    height: 40px;
+    width: 40px;
+}
+
+.invert {
+    filter: invert();
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    transition: all 500ms ease-in;
+}
+
+.black {
+    background-color: black;
+    color: white;
+    /* filter: brightness(50%) invert(); */
+}
+
+.container {
+    /* border: 2px solid red; */
+    height: 900px;
+    overflow-x: scroll;
+    width: 900px;
+    min-height: 100vh;
+    max-width: 90vw;
+    margin: auto;
+    padding-inline: 4rem;
+    padding-top: 2rem;
+}
+
+.head2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI';
+    font-size: 70%;
+    font-weight: 1000;
+    text-align: center;
+    color: rgb(40, 25, 25);
+}
+
+.head {
+    letter-spacing: 10px;
+    font-weight: 900;
+    font-size: xx-large;
+}
+
+header {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5vh;
+}
+
+.cart img {
+    width: 30px;
+    cursor: pointer;
+}
+
+.cart {
+    height: 30px;
+    width: 30px;
+    position: relative;
+}
+
+.cart span {
+    position: absolute;
+    display: flex;
+    top: 0;
+    left: 90%;
+    background-color: rgb(223, 21, 21);
+    justify-content: center;
+    width: 15px;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.card {
+    outline: 2px solid black;
+    height: 100%;
+    width: 100%;
+}
+
+.listitems {
+    margin-top: 2vh;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    /* max-width: 800px; */
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.btns .checkout {
+    background-color: burlywood;
+    cursor: pointer;
+}
+
+.listitems img {
+    width: 208px;
+    height: 188px;
+    border-radius: 20px;
+}
+
+.one {
+    line-height: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+h3 {
+    letter-spacing: 7px;
+    text-align: center;
+}
+
+.price {
+    letter-spacing: 3px;
+}
+
+.addtocart {
+    cursor: pointer;
+    height: 50px;
+    width: 100%;
+}
+
+/* .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} */
+
+/* .head .cross{
+    display: inline-flex;
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+    background-color: beige;
+    margin-right: 10px;
+
+} */
+
+
+.hidden {
+    display: none;
+}
+
+.template {
+    display: grid;
+    grid-template-rows: 80px 1fr 50px;
+    width: 20vw;
+    border: none;
+    background-color: #51565d;
+    position: fixed;
+    /* better for sliding panel */
+    top: 7.4rem;
+    bottom: 0;
+    right: -50vw;
+    /* Hide completely to the right */
+    transition: right 0.4s ease-in-out;
+}
+.subtract,.addition{
+    cursor: pointer;
+}
+
+aside .btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#jamoon {
+    height: 50px;
+    width: 60px;
+}
+
+.btns .close{
+    cursor: pointer;
+}
+
+.item,
+.list {
+    width: 100%;
+    overflow-y: auto;
+}
+
+.container::-webkit-scrollbar {
+    display: none;
+}
+
+.item,
+.list::-webkit-scrollbar {
+    display: none;
+}
+
+.list ul li .item {
+    margin-inline: 5px;
+    display: grid;
+    gap: 5px;
+    grid-template-columns: 20% 30% 10% 30%;
+    place-items: center;
+    place-content: center;
+    /* justify-content: center; */
+    text-align: center;
+    height: 80px;
+    align-items: center;
+}
+
+.list ul {
+    /* border: 2px solid black; */
+    width: 100%;
+    height: 100%;
+}
+
+.list ul li {
+    border-bottom:2px solid #51565d;
+    background-color: rgb(238, 247, 247);
+    color: black;
+    list-style-type: none;
+    width: 100%;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.quantity button {
+    display: inline block;
+    width: 20px;
+    height: 20px;
+    border-radius: 20%;
+    background-color: aliceblue;
+}
+
+.quantity span {
+    color: beige;
+}
+
+
+@media (maxwidth:400px) {}

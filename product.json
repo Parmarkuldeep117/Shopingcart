@@ -1,0 +1,38 @@
+[
+    {
+    "id":"1",
+    "name":"myFAv",
+    "price": 300,
+    "image":"images/image1.jpeg"
+},
+    {
+    "id":"2",
+    "name":"myFAv",
+    "price": 200,
+    "image":"images/image2.jpeg"
+},
+    {
+    "id":"3",
+    "name":"myFAv",
+    "price": 250,
+    "image":"images/image3.jpeg"
+},
+    {
+    "id":"4",
+    "name":"myFAv",
+    "price": 350,
+    "image":"images/image4.jpeg"
+},
+    {
+    "id":"5",
+    "name":"myFAv",
+    "price": 500,
+    "image":"images/image5.jpeg"
+},
+    {
+    "id":"6",
+    "name":"myFAv",
+    "price": 260,
+    "image":"images/image6.jpeg"
+}
+]
